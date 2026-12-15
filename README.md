@@ -1,9 +1,9 @@
 # Utility Tool for the BMulator V6 
 Windows Tool to change the BMulator Settings
 
-Lastest BMulator .uf2 Firmware V6.12
+Lastest BMulator .uf2 Firmware V6.13
 
-Lastest BMulator Utility Tool V1.1
+Lastest BMulator Utility Tool V1.2
 
 PURCHASE YOUR BMULATOR [HERE][1]
 
